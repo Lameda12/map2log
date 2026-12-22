@@ -34,10 +34,10 @@ New York comes with it, ready to use. 247 more cities install with one click, an
 | a command | `map2log call search '{"query":"Katz Delicatessen"}'` |
 
 <p align="center">
-  <a href="docs/readme/demo.mp4"><img src="docs/readme/demo.jpg" width="820" alt="Watch the video: a route in New York goes around a road that an agent reported closed"></a>
+  <a href="docs/readme/demo.mp4"><img src="docs/readme/demo.gif" width="820" alt="Demo: install map2log, search New York, and a route in New York goes around a road that an agent reported closed"></a>
 </p>
 <p align="center">
-  <sub>55 seconds, no sound: install, find a place in New York, watch a route go around a road an agent reported closed, add Mexico City.</sub>
+  <sub>Install, find a place in New York, watch a route go around a road an agent reported closed, add Mexico City. Click for the <a href="docs/readme/demo.mp4">sharper video</a>.</sub>
 </p>
 
 ## Install
