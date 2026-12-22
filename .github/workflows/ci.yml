@@ -1,0 +1,23 @@
+name: Test
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-24.04, macos-15]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: cargo test --locked
+      - run: node --test tests/lang.mjs
+      - run: cargo build --release --locked
+      - name: Install a small city and use it
+        run: |
+          export MAP2LOG_DATA=$RUNNER_TEMP/cities
+          target/release/map2log install Sucre
+          target/release/map2log call search '{"query":"plaza"}' | grep -q '"name"'

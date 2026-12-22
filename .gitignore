@@ -1,0 +1,5 @@
+target/
+/data
+/dist
+/.mcp.json
+.DS_Store

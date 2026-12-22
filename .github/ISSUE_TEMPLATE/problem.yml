@@ -1,0 +1,33 @@
+name: Report a problem
+description: Something is broken, wrong or confusing
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Only the first question is required. Please leave out anything private, such as your home address. For a security problem, use the Security tab instead.
+  # Links fill these in through URL parameters, so keep the ids.
+  - type: textarea
+    id: what
+    attributes:
+      label: "What went wrong?"
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: "Where?"
+      placeholder: "city, web page, agent, install"
+  - type: textarea
+    id: steps
+    attributes:
+      label: "How can we see it too? (optional)"
+      placeholder: "What you did, step by step"
+  - type: textarea
+    id: fix
+    attributes:
+      label: "Do you have an idea for a fix, or want to help? (optional)"
+  - type: input
+    id: version
+    attributes:
+      label: "Version and system"
+      placeholder: "map2log 0.1.0, macOS"

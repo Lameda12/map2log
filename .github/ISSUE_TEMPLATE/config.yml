@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Wrong or missing place on the map
+    url: https://www.openstreetmap.org/fixthemap
+    about: The map data comes from OpenStreetMap. Fix it there and everybody gets the fix.
+  - name: Send an email instead
+    url: https://github.com/Lameda12/map2log#report-a-problem
+    about: No GitHub account needed. The README has the address and a short template.
+  - name: Report a security problem
+    url: https://github.com/Lameda12/map2log/security/advisories/new
+    about: Please report it privately, not in a public issue.

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#16213a" role="img" aria-label="OpenStreetMap extracts are built into one index file per city. The map2log program reads it and serves agents over MCP and people over a web page.">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0l10 5-10 5z" fill="#1b3a94"/></marker></defs>
+<rect width="960" height="400" rx="12" fill="#f1f4f6"/>
+<g fill="#fff" stroke="#1b3a94" stroke-width="2"><rect x="30" y="50" width="210" height="90" rx="6"/><rect x="30" y="250" width="210" height="100" rx="6"/><rect x="730" y="50" width="200" height="90" rx="6"/><rect x="730" y="250" width="200" height="100" rx="6"/></g>
+<rect x="350" y="50" width="270" height="300" rx="8" fill="#1b3a94"/><rect x="356" y="56" width="258" height="288" rx="5" fill="none" stroke="#fff" stroke-width="3"/>
+<g font-weight="700" font-size="18"><text x="48" y="84">City extract</text><text x="48" y="284">City folder</text><text x="748" y="84">AI agents</text><text x="748" y="284">People</text><text x="380" y="96" fill="#fff" font-size="24">map2log</text></g>
+<text x="48" y="110">OpenStreetMap data from</text><text x="48" y="130">BBBike or Geofabrik</text><text x="48" y="310">one index file per city,</text><text x="48" y="330">one log of road reports</text>
+<text x="748" y="110">MCP over stdio, or</text><text x="748" y="130">HTTP with JSON</text><text x="748" y="310">web page with a map,</text><text x="748" y="330">in ten languages</text>
+<g fill="#fff"><text x="380" y="138">Search: places and addresses</text><text x="380" y="172">Directions: A* with landmarks,</text><text x="380" y="192">turn bans, live reports</text><text x="380" y="226">Reports: jams, closures, votes</text><text x="380" y="272">One program. No database,</text><text x="380" y="292">no account, no outside server</text><text x="380" y="312">for search or directions.</text></g>
+<g stroke="#1b3a94" stroke-width="3" fill="none" marker-end="url(#a)"><path d="M135 140V248"/><path d="M240 300H348" marker-start="url(#a)"/><path d="M622 95H728" marker-start="url(#a)"/><path d="M622 300H728" marker-start="url(#a)"/></g>
+<text x="147" y="200">install (once)</text><text x="253" y="288" font-size="14">mapped</text>
+</svg>
