@@ -15,7 +15,7 @@ Thank you for helping. Small contributions are welcome, and you do not have to w
 You need a current [Rust](https://rustup.rs) (tested with 1.93), [Node.js](https://nodejs.org) for the tests, and `curl`.
 
 ```bash
-git clone https://github.com/Lameda12/map2log
+git clone --branch dev https://github.com/Lameda12/map2log
 cd map2log
 cargo install --locked --path .
 ```
@@ -73,6 +73,13 @@ python3 scripts/cities.py
 - **Cities anywhere else** need a new source in the script, so open an issue first. For your own use you can build one from any extract today: `map2log import <file.osm.pbf> --area <name> [--bbox west,south,east,north]`.
 
 Install the new city and try a search and a route before you send it.
+
+## Branches
+
+- `main` is what people see and install. It changes only when `dev` is ready, and releases are made from it.
+- `dev` is where new work is tried and tested. Start your branch from `dev`, and pick `dev` as the base of your pull request.
+
+Only the maintainer merges.
 
 ## Pull requests
 
